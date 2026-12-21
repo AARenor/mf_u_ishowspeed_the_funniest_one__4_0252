@@ -6,7 +6,7 @@ TEXT = "I stretched. The tablecloth moved. The vase moved farther. I stayed exac
 
 
 def output_dir():
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main():
